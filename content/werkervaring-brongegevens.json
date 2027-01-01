@@ -1,0 +1,173 @@
+[
+  {
+    "organisatie": "KB nationale bibliotheek",
+    "functie": "Cloud Consultant",
+    "periode": "apr. 2026 – heden",
+    "categorie": "cloud",
+    "plaats": "Den Haag",
+    "vorm": "Freelance",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Royal HaskoningDHV",
+    "functie": "Azure Cloud Consultant",
+    "periode": "dec. 2024 – apr. 2026",
+    "categorie": "cloud",
+    "plaats": "Amersfoort",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Belastingdienst",
+    "functie": "Azure Cloud Consultant",
+    "periode": "mei 2023 – dec. 2024",
+    "categorie": "cloud",
+    "plaats": "",
+    "vorm": "Hybride",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Ministerie van Buitenlandse Zaken",
+    "functie": "Azure Cloud Consultant",
+    "periode": "mei 2020 – mei 2023",
+    "categorie": "cloud",
+    "plaats": "Den Haag",
+    "vorm": "Freelance",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Omgevingsdienst Haaglanden",
+    "functie": "Azure Cloud Consultant",
+    "periode": "feb. 2020 – mei 2020",
+    "categorie": "cloud",
+    "plaats": "Den Haag",
+    "vorm": "Freelance",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Nouryon",
+    "functie": "Cloud Engineer",
+    "periode": "mrt. 2019 – feb. 2020",
+    "categorie": "cloud",
+    "plaats": "Amsterdam",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "NN Group",
+    "functie": "Scrummaster Azure Cloud Services",
+    "periode": "jan. 2018 – feb. 2019",
+    "categorie": "cloud",
+    "plaats": "Den Haag en omgeving",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "NN",
+    "functie": "Technical Consultant Cloud Services",
+    "periode": "jun. 2016 – feb. 2019",
+    "categorie": "cloud",
+    "plaats": "Den Haag",
+    "vorm": "",
+    "omschrijving": "Binnen een DevOps-team veilige en compliant PaaS- en IaaS-services creëren met Azure en PowerShell."
+  },
+  {
+    "organisatie": "NN",
+    "functie": "Technical Consultant Windows Backend Services",
+    "periode": "mei 2015 – mei 2016",
+    "categorie": "workplace",
+    "plaats": "Den Haag",
+    "vorm": "",
+    "omschrijving": "Operationele werkzaamheden om de Windows-serverinfrastructuur beschikbaar en veilig te houden, en engineering om beschikbaarheid en beveiliging te verbeteren."
+  },
+  {
+    "organisatie": "NN Investment Partners",
+    "functie": "Technical Consultant Workplace Services",
+    "periode": "okt. 2012 – jun. 2015",
+    "categorie": "workplace",
+    "plaats": "Den Haag",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Nationale-Nederlanden",
+    "functie": "Technical Consultant Windows 7 & SCCM",
+    "periode": "nov. 2011 – sep. 2012",
+    "categorie": "workplace",
+    "plaats": "Den Haag",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Raad voor de Kinderbescherming",
+    "functie": "Technical Consultant SCCM, Forefront",
+    "periode": "sep. 2011 – nov. 2011",
+    "categorie": "workplace",
+    "plaats": "Randstad",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Agis Zorgverzekeringen",
+    "functie": "Technical Consultant SCCM and packaging",
+    "periode": "nov. 2009 – sep. 2011",
+    "categorie": "workplace",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "ING Real Estate",
+    "functie": "Technical Consultant Vista, SCCM",
+    "periode": "mei 2008 – aug. 2009",
+    "categorie": "workplace",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Hewlett-Packard",
+    "functie": "Consultant HPOV CM (Radia)",
+    "periode": "jan. 2006 – mei 2008",
+    "categorie": "workplace",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Hogeschool Utrecht",
+    "functie": "Technical Consultant",
+    "periode": "2007 – apr. 2008",
+    "categorie": "consultancy",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Universiteit van Amsterdam",
+    "functie": "Technical Consultant HPOV CM (Radia)",
+    "periode": "feb. 2007 – sep. 2007",
+    "categorie": "workplace",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Ordina",
+    "functie": "Technical Consultant",
+    "periode": "2006 – 2007",
+    "categorie": "consultancy",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  },
+  {
+    "organisatie": "Ministerie van Buitenlandse Zaken",
+    "functie": "Technical consultant",
+    "periode": "1999 – 2005",
+    "categorie": "consultancy",
+    "plaats": "",
+    "vorm": "",
+    "omschrijving": ""
+  }
+]

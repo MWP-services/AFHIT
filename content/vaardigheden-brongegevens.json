@@ -1,0 +1,35 @@
+{
+  "Cloud & DevOps": [
+    "Microsoft Azure",
+    "Infrastructure as code (IaC)",
+    "Azure DevOps",
+    "Kubernetes",
+    "DevOps",
+    "PowerShell",
+    "PaaS",
+    "Cloud Computing IaaS",
+    "Continuous Integration",
+    "Continuous Delivery"
+  ],
+  "Infrastructuur": [
+    "Server Administration",
+    "Windows Server",
+    "Active Directory",
+    "Virtualization",
+    "Security",
+    "Infrastructure",
+    "Information Technology"
+  ],
+  "Werkplek & configuratie": [
+    "System Center Configuration Manager (SCCM)",
+    "Windows 7",
+    "Configuration Management",
+    "HP Openview"
+  ],
+  "Werkwijze & samenwerking": [
+    "Scrum",
+    "Agile Methodologies",
+    "ITIL",
+    "Communication"
+  ]
+}

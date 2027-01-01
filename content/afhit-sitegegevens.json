@@ -1,0 +1,33 @@
+{
+  "bedrijf": "AFHIT",
+  "contactpersoon": "Arjan Honkoop",
+  "adres": "Wethouder Venteweg 30A",
+  "postcode": "2805 JP",
+  "plaats": "Gouda",
+  "kvk": "75079097",
+  "email": "Arjan.Honkoop@afhit.nl",
+  "telefoon": "+31 6 4201 0942",
+  "btw_id_aangeleverd": "NL860133539",
+  "btw_id_publiceerbaar": "NL860133539B01",
+  "btw_opmerking": "Volledige nummer op 6 december 2026 gecontroleerd in VIES: geldig; naam en adres komen overeen.",
+  "linkedin": "https://www.linkedin.com/in/arjan-honkoop-7966174/",
+  "persoonlijke_interesses": [
+    "Vernieuwen en innoveren in huis",
+    "Zelf een thuisbatterij geïnstalleerd",
+    "Tijd met familie",
+    "Ontspannen op de bank"
+  ],
+  "peildatum": "2026-12-06",
+  "juridische_naam": "V.O.F. AFHIT",
+  "publieke_url": "https://afhit.nl",
+  "privacy": {
+    "emailverwerking": "Microsoft",
+    "bestandsopslag": "Microsoft OneDrive",
+    "voicemail": false,
+    "gespreksopnames": false,
+    "losse_vragen_maanden": 12,
+    "gewone_projectcorrespondentie_jaren": 2,
+    "fiscale_administratie_jaren": 7
+  },
+  "domein_bevestigd_op": "2026-12-08"
+}
