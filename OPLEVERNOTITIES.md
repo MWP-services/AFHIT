@@ -40,3 +40,7 @@ Het voorkeursdomein is op 8 december 2026 bevestigd als https://afhit.nl. De pub
 Extra eigen foto’s zijn welkom, maar niet nodig om deze versie te publiceren. De galerij bevat het beschikbare echte portret. Concrete nieuwe projectresultaten of een uitgebreider dienstenaanbod kunnen later worden toegevoegd zodra Arjan die inhoud heeft bevestigd.
 
 De bestaande Sites-preview blijft afgeschermd. De download bevat een zelfstandige publieke `dist/`, zonder Sites-opslag, authenticatie of serverfuncties.
+
+## Privacy-aanpassing · 1 januari 2027
+
+Op verzoek is het straatadres van de privacypagina verwijderd: uit de verklaring, de footer op die pagina en de gestructureerde gegevens van die pagina. De juridische naam, contactpersoon, KvK, e-mail en telefoon blijven beschikbaar. Het adres blijft in de bedrijfsgegevens op Contact en in de footer van de overige pagina’s staan. De brongegevens zijn behouden voor die vermeldingen.
